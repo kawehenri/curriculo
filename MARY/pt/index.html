@@ -231,6 +231,60 @@
   /* ======== QUEBRA DE PÁGINA ======== */
   .page-break { page-break-before: always; }
 
+  /* ======== CERTIFICADOS (texto + imagem) ======== */
+  .certificates-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12pt;
+    margin: 6pt 0 4pt 0;
+  }
+
+  .certificate-card {
+    border: 1pt solid #e2c9db;
+    padding: 8pt 10pt;
+    border-radius: 3pt;
+    background: #fdfbfd;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .certificate-card h3 {
+    font-size: 10.5pt;
+    margin: 0 0 3pt 0;
+    color: #1a202c;
+  }
+
+  .certificate-meta {
+    font-size: 9pt;
+    color: #718096;
+    margin-bottom: 2pt;
+  }
+
+  .certificate-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1pt solid #d6c4d0;
+    margin-top: 6pt;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  @media print {
+    .certificate-card {
+      page-break-inside: avoid;
+      break-inside: avoid;
+      background: #fff;
+    }
+    .certificate-card img {
+      page-break-inside: avoid;
+      break-inside: avoid;
+      max-height: 220pt;
+      object-fit: contain;
+      object-position: top left;
+    }
+  }
+
 </style>
 </head>
 <body>
@@ -241,7 +295,7 @@
     <img src="../../imgs/MARY.jpg" alt="Foto de Maryana Cardoso" class="profile-photo">
     <div class="header-info">
       <h1>Maryana Cardoso da Silva</h1>
-      <p class="header-subtitle">Biomedicina em curso · Apoio administrativo · Atendimento ao público</p>
+      <p class="header-subtitle">Biomedicina · Ciências da saúde · Formação em andamento</p>
       <div class="contact-row">
         <span class="contact-item"><i class="icon">✉</i> maryzocardoso07@gmail.com</span>
         <span class="contact-item"><i class="icon">📞</i> (61) 98546-0528</span>
@@ -255,7 +309,7 @@
     <h2>Resumo Profissional</h2>
     <hr class="divider">
     <p>
-      Profissional com <strong>disponibilidade imediata</strong>, experiência como <strong>auxiliar administrativa</strong> e atendimento ao público. Atualmente cursa <strong>Biomedicina na Universidade Católica de Brasília (UCB)</strong>, com base em ciências da natureza e perfil analítico. Organizada, responsável e comunicativa, com <strong>inglês intermediário</strong> (imersão de 6 meses nos EUA) e competências de disciplina, foco e trabalho em equipe desenvolvidas no esporte de alto rendimento.
+      Estudante de <strong>Biomedicina na Universidade Católica de Brasília (UCB)</strong>, com experiência atual como <strong>auxiliar administrativa</strong> em atendimento ao público, organização documental e rotinas de controle. Em formação com <strong>aulas práticas semanais em laboratório</strong>, contato com EPIs, biossegurança e equipamentos. Inglês intermediário para conversação do dia a dia (imersão em Washington, EUA) e trajetória de alto rendimento na ginástica rítmica, com maturidade e exemplo junto a atletas mais novas.
     </p>
   </section>
 
@@ -264,7 +318,7 @@
     <h2>Objetivo Profissional</h2>
     <hr class="divider">
     <p>
-      Atuar em oportunidades alinhadas ao meu perfil, especialmente em apoio administrativo, atendimento, recepção, operações e rotinas de organização. Mantenho abertura para diferentes segmentos e funções, com foco em aprendizado contínuo, treinamento interno e entrega de resultados com comprometimento, agilidade e responsabilidade.
+      Concluir a graduação em Biomedicina e continuar se aperfeiçoando na área, com formação técnica sólida e visão de longo prazo. Perspectivas de carreira: preparação para concurso visando <strong>perícia criminal</strong> ou especialização em <strong>procedimentos estéticos com base biomédica</strong> — caminhos que pedem rigor científico, ética e constante atualização.
     </p>
   </section>
 
@@ -279,7 +333,12 @@
     </div>
     <p class="entry-company">Universidade Católica de Brasília (UCB) – Brasília, DF</p>
     <ul>
-      <li>Graduação em andamento com foco em ciências da saúde, análise crítica e base técnico-científica para atuação em ambientes laboratoriais e clínicos.</li>
+      <li>Graduação em andamento com foco em ciências da saúde, análise crítica e base técnico-científica para ambientes laboratoriais e clínicos.</li>
+      <li><strong>Podcast MetaboCast — “Célula a Célula”</strong> (individual; já gravado): roteiro e gravação sobre metabolismo celular em dietas low-carb — glucagon, glicogenólise, gliconeogênese e cetogênese.</li>
+      <li><strong>Genética:</strong> dossiê de aconselhamento genético com caso de Síndrome de Down por translocação robertsoniana rob(14;21), heredograma de três gerações e interpretação de cariótipo e FISH.</li>
+      <li><strong>Bases do Diagnóstico Laboratorial:</strong> análise de não conformidades na fase pré-analítica (coleta venosa) envolvendo hemograma, coagulograma, glicemia e perfil lipídico, com atenção à ordem dos tubos e interferências.</li>
+      <li>Prática acadêmica de <strong>estímulo de pontos auriculares (auriculoterapia)</strong> em aula de Biomedicina: mapeamento e estímulo de pontos reflexos da orelha relacionados a respostas no organismo.</li>
+      <li>Aulas práticas <strong>semanais</strong> em laboratório; contato com EPIs, normas de biossegurança e equipamentos.</li>
     </ul>
 
     <div class="entry-header">
@@ -288,9 +347,9 @@
     </div>
     <p class="entry-company">SESI-SENAI – Taguatinga, DF</p>
     <ul>
-      <li>Participação na <strong>Mostra de Ciências</strong>: desenvolvimento e apresentação de projetos científicos interdisciplinares, estimulando o pensamento crítico e a metodologia científica.</li>
-      <li>Participação em <strong>Mostras Literárias</strong>: apresentações acadêmicas com foco em produção textual, argumentação e comunicação oral.</li>
-      <li>Formação com ênfase em biologia, química e física, consolidando raciocínio lógico, leitura de dados e base sólida em ciências da natureza.</li>
+      <li>Participação na <strong>Mostra de Ciências</strong>: criação da <strong>horta escolar</strong> no próprio SESI, em projeto interdisciplinar cujo sistema de irrigação (AquaFloww) foi desenvolvido por outra turma.</li>
+      <li>Participação em <strong>Mostras Literárias</strong> do SESI, com apresentação oral e produção textual.</li>
+      <li>Formação com ênfase em biologia, química e física, consolidando raciocínio lógico e base em ciências da natureza.</li>
     </ul>
   </section>
 
@@ -301,16 +360,15 @@
 
     <div class="entry-header">
       <h3>Auxiliar Administrativo</h3>
-      <span class="entry-meta">2025</span>
+      <span class="entry-meta">Set/2025 – Atual · 20h/semana</span>
     </div>
     <p class="entry-company">Start Sports · Projeto Esportivo — SESI Taguatinga, DF</p>
     <ul>
-      <li>Organização e gestão de contratos utilizando <strong>Microsoft Word</strong> e <strong>Microsoft Excel</strong>, garantindo controle eficiente da documentação.</li>
-      <li>Atendimento direto a pais e responsáveis, desenvolvendo comunicação clara, empática e profissional.</li>
-      <li>Controle e acompanhamento de pagamentos, assegurando regularidade financeira das atividades.</li>
-      <li>Gestão administrativa de atividades esportivas, coordenando agendamentos e registros operacionais.</li>
-      <li>Suporte logístico e organizacional em competições e eventos esportivos das modalidades <strong>Judô</strong>, <strong>Jiu-Jitsu</strong> e <strong>Ginástica</strong>.</li>
-      <li>Apoio na organização de eventos internos, contribuindo para o bom andamento das atividades institucionais.</li>
+      <li>Atende cerca de <strong>15 a 20 pessoas por dia</strong> (pais e responsáveis), resolvendo sobretudo dúvidas de <strong>pagamento</strong> e questões gerais sobre aulas, mensalidades e contratos; consulta registros no sistema da empresa.</li>
+      <li>Monta e atualiza planilhas no <strong>Excel</strong> e no <strong>Google Planilhas</strong> separando responsáveis com pagamentos em dia e em atraso, apoiando organização de cobrança e controle — o que contribui para evitar atrasos e cobranças duplicadas.</li>
+      <li>Cria <strong>formulários</strong> para mapear o interesse dos pais em materiais de ginástica, matrícula e participação em competições; extrai planilhas e analisa os resultados para definir a quem enviar mensagens.</li>
+      <li>Utiliza <strong>Google Drive</strong>, <strong>Google Docs</strong>, <strong>Canva</strong>, <strong>WhatsApp Business</strong> e sistema de agenda no suporte às rotinas de atendimento e comunicação.</li>
+      <li>Apoia competições de <strong>ginástica</strong> e <strong>judô</strong> (cerca de 5 eventos de grande porte): administração de notas, entrega de lembrancinhas/medalhas, escala, material e transporte.</li>
     </ul>
   </section>
 
@@ -326,13 +384,52 @@
       </div>
       <p class="entry-company">Escola Brasiliense de Ginástica Rítmica (EBGR)</p>
       <ul>
-        <li>Treinamento de <strong>alto rendimento</strong> por 5 anos, com participação em competições regionais e nacionais dentro e fora de Brasília.</li>
-        <li>Locais de treinamento: <strong>Universidade Católica de Brasília</strong> e <strong>SESI Taguatinga</strong>.</li>
-        <li>Rotina de treinos: 4 horas diárias, 3 vezes por semana — desenvolvendo gestão de tempo e foco em alta performance.</li>
-        <li>Experiência esportiva de alto nível que consolidou habilidades diretamente aplicáveis ao mercado de trabalho:
-          <strong>disciplina</strong>, <strong>resiliência</strong>, <strong>trabalho em equipe</strong>, <strong>controle emocional</strong>, <strong>foco</strong> e <strong>comprometimento com metas</strong>.
-        </li>
+        <li>Competiu em <strong>São Paulo</strong> e <strong>Brasília</strong>, com classificação de destaque: <strong>1º lugar no nível 3</strong> de ginástica rítmica.</li>
+        <li>Uma das atletas mais maduras da turma: viajou com meninas mais novas e serviu de <strong>exemplo e referência</strong> de postura e comprometimento.</li>
+        <li>Treinamento de alto rendimento por 5 anos; locais de treino: <strong>Universidade Católica de Brasília</strong> e <strong>SESI Taguatinga</strong>.</li>
+        <li>Rotina de treinos: 4 horas diárias, 3 vezes por semana — desenvolvendo gestão de tempo, disciplina e foco.</li>
+        <li>Apoiou o treino de alunas mais novas, reforçando comunicação, paciência e trabalho em equipe.</li>
       </ul>
+    </div>
+  </section>
+
+  <!-- ===== ATIVIDADES COMPLEMENTARES ===== -->
+  <section>
+    <h2>Atividades Complementares</h2>
+    <hr class="divider">
+    <ul>
+      <li>Voluntária na organização de <strong>encontros de jovens católicos</strong>, atividades do <strong>Caminho Neocatecumenal</strong> e <strong>peregrinações</strong> — apoio logístico e de acolhimento em comunidade.</li>
+    </ul>
+  </section>
+
+  <!-- ===== CERTIFICADOS ===== -->
+  <section>
+    <h2>Certificados e Cursos</h2>
+    <hr class="divider">
+
+    <div class="certificates-list">
+
+      <article class="certificate-card">
+        <h3>Jornada de Atualização em Ciências Biomédicas do Distrito Federal</h3>
+        <p class="certificate-meta"><strong>Emissor:</strong> Associação dos Biomédicos do Distrito Federal (ABDF) — ADUnB, Brasília/DF</p>
+        <p class="certificate-meta"><strong>Conclusão:</strong> Set/2026 · 20h</p>
+        <img src="../certs/jornada-abdf.jpg" alt="Certificado — Jornada de Atualização em Ciências Biomédicas do DF — ABDF — Maryana Cardoso — Set/2026 · 20h">
+      </article>
+
+      <article class="certificate-card">
+        <h3>Perfusão Extracorpórea</h3>
+        <p class="certificate-meta"><strong>Emissor:</strong> Liga Acadêmica de Imagem, Diagnóstico e Terapia (LAIDT) — UCB</p>
+        <p class="certificate-meta"><strong>Conclusão:</strong> Jul/2026 · 10h</p>
+        <img src="../certs/perfusao-laidt.jpg" alt="Certificado — Perfusão Extracorpórea — LAIDT/UCB — Maryana Cardoso — Jul/2026 · 10h">
+      </article>
+
+      <article class="certificate-card">
+        <h3>1º Minicurso de Imaginologia da LAIDT — Módulo I</h3>
+        <p class="certificate-meta"><strong>Emissor:</strong> Liga Acadêmica de Imagem, Diagnóstico e Terapia (LAIDT) — UCB</p>
+        <p class="certificate-meta"><strong>Conclusão:</strong> Mai/2026 · 2h</p>
+        <img src="../certs/imaginologia-laidt.jpg" alt="Certificado — 1º Minicurso de Imaginologia da LAIDT Módulo I — Maryana Cardoso — Mai/2026 · 2h">
+      </article>
+
     </div>
   </section>
 
@@ -341,12 +438,16 @@
     <h2>Competências Técnicas</h2>
     <hr class="divider">
     <ul class="skills-grid">
-      <li>• Microsoft Word</li>
+      <li>• Google Planilhas / Excel</li>
       <li>• Atendimento ao público</li>
-      <li>• Microsoft Excel</li>
+      <li>• Google Drive / Google Docs</li>
       <li>• Apoio administrativo</li>
+      <li>• Canva</li>
+      <li>• WhatsApp Business</li>
+      <li>• Sistema de agenda</li>
       <li>• Organização de documentos</li>
       <li>• Organização de eventos</li>
+      <li>• Biossegurança / prática laboratorial</li>
     </ul>
   </section>
 
@@ -363,7 +464,7 @@
       <span class="tag">Responsabilidade</span>
       <span class="tag">Gestão de tempo</span>
       <span class="tag">Proatividade</span>
-      <span class="tag">Resiliência</span>
+      <span class="tag">Liderança pelo exemplo</span>
       <span class="tag">Inteligência emocional</span>
     </div>
   </section>
@@ -378,9 +479,9 @@
     </div>
     <div class="language-row">
       <span class="language-name">Inglês</span>
-      <span class="language-level">Intermediário (conversação)</span>
+      <span class="language-level">Intermediário (conversação do dia a dia)</span>
     </div>
-    <p class="language-note">Imersão de 6 meses nos Estados Unidos com curso de inglês, com foco em fluência conversacional e comunicação em ambiente internacional.</p>
+    <p class="language-note">Imersão em Washington (EUA); inglês para conversação cotidiana. Após o retorno, utilizou o idioma em atividades de curso.</p>
   </section>
 
 </div>

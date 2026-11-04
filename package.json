@@ -7,6 +7,7 @@
     "gerar": "node gerar_pdf.js",
     "gerar:elma": "node gerar_pdf_elma.js",
     "gerar:falcao": "node gerar_pdf_falcao.js",
+    "gerar:mary": "node gerar_pdf_mary.js",
     "comprimir:falcao": "node falcao/comprimir-imagens.js"
   },
   "devDependencies": {

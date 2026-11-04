@@ -231,6 +231,60 @@
   /* ======== PAGE BREAK ======== */
   .page-break { page-break-before: always; }
 
+  /* ======== CERTIFICATES (text + image) ======== */
+  .certificates-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12pt;
+    margin: 6pt 0 4pt 0;
+  }
+
+  .certificate-card {
+    border: 1pt solid #e2c9db;
+    padding: 8pt 10pt;
+    border-radius: 3pt;
+    background: #fdfbfd;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .certificate-card h3 {
+    font-size: 10.5pt;
+    margin: 0 0 3pt 0;
+    color: #1a202c;
+  }
+
+  .certificate-meta {
+    font-size: 9pt;
+    color: #718096;
+    margin-bottom: 2pt;
+  }
+
+  .certificate-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1pt solid #d6c4d0;
+    margin-top: 6pt;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  @media print {
+    .certificate-card {
+      page-break-inside: avoid;
+      break-inside: avoid;
+      background: #fff;
+    }
+    .certificate-card img {
+      page-break-inside: avoid;
+      break-inside: avoid;
+      max-height: 220pt;
+      object-fit: contain;
+      object-position: top left;
+    }
+  }
+
 </style>
 </head>
 <body>
@@ -241,7 +295,7 @@
     <img src="../../imgs/MARY.jpg" alt="Maryana Cardoso Photo" class="profile-photo">
     <div class="header-info">
       <h1>Maryana Cardoso da Silva</h1>
-      <p class="header-subtitle">Biomedical Science student · Administrative support · Customer service</p>
+      <p class="header-subtitle">Biomedical Science · Health sciences · Degree in progress</p>
       <div class="contact-row">
         <span class="contact-item"><i class="icon">✉</i> maryzocardoso07@gmail.com</span>
         <span class="contact-item"><i class="icon">📞</i> +55 61 98546-0528</span>
@@ -255,7 +309,7 @@
     <h2>Professional Summary</h2>
     <hr class="divider">
     <p>
-      Professional with <strong>immediate availability</strong>, hands-on experience as an <strong>administrative assistant</strong>, and strong customer service skills. Currently pursuing a <strong>Bachelor's Degree in Biomedical Science at the Catholic University of Brasilia (UCB)</strong>, with an analytical profile and a solid natural sciences background. Organized, reliable, and communicative, with <strong>intermediate English</strong> (6-month immersion in the U.S.) and transferable strengths in discipline, focus, and teamwork developed through elite-level athletics.
+      <strong>Biomedical Science</strong> student at the <strong>Catholic University of Brasília (UCB)</strong>, currently working as an <strong>administrative assistant</strong> with hands-on experience in customer service, document organization, and operational control routines. In training with <strong>weekly laboratory practice</strong>, exposure to PPE, biosafety standards, and equipment. Intermediate English for everyday conversation (immersion in Washington, D.C., USA) and a high-performance rhythmic gymnastics background marked by maturity and leading by example with younger athletes.
     </p>
   </section>
 
@@ -264,7 +318,7 @@
     <h2>Career Objective</h2>
     <hr class="divider">
     <p>
-      To contribute in opportunities aligned with my profile, especially in <strong>administrative support, customer service, reception, office operations, and organizational routines</strong>. Open to different industries and role scopes, with a strong commitment to continuous learning, on-the-job training, and consistent performance.
+      To complete the Biomedical Science degree and keep advancing in the field, with a solid technical foundation and a long-term outlook. Career paths ahead: preparing for a public competition toward <strong>forensic science (criminalistics)</strong>, or specializing in <strong>aesthetic procedures grounded in biomedicine</strong> — routes that call for scientific rigor, ethics, and continuous learning.
     </p>
   </section>
 
@@ -277,9 +331,14 @@
       <h3>Bachelor's Degree in Biomedical Science (In Progress)</h3>
       <span class="entry-meta">2026 – Present</span>
     </div>
-    <p class="entry-company">Catholic University of Brasilia (UCB) – Brasilia, DF, Brazil</p>
+    <p class="entry-company">Catholic University of Brasília (UCB) – Brasília, DF, Brazil</p>
     <ul>
-      <li>Undergraduate program in progress focused on health sciences, scientific reasoning, and technical foundations for laboratory and clinical environments.</li>
+      <li>Undergraduate program focused on health sciences, scientific reasoning, and technical foundations for laboratory and clinical settings.</li>
+      <li><strong>MetaboCast podcast — “Célula a Célula”</strong> (individual; recorded): wrote and recorded a script on cellular metabolism under low-carb diets — glucagon, glycogenolysis, gluconeogenesis, and ketogenesis.</li>
+      <li><strong>Genetics:</strong> genetic counseling dossier on Down syndrome caused by Robertsonian translocation rob(14;21), including a three-generation pedigree and interpretation of karyotype and FISH results.</li>
+      <li><strong>Foundations of Laboratory Diagnosis:</strong> analysis of pre-analytical nonconformities in venous blood collection involving CBC, coagulation profile, glucose, and lipid panel, with attention to tube order of draw and interferences.</li>
+      <li>Academic practice of <strong>auricular point stimulation (auriculotherapy)</strong> in Biomedicine coursework: mapping and stimulating reflex points on the ear related to physiological responses.</li>
+      <li><strong>Weekly</strong> laboratory classes; exposure to PPE, biosafety standards, and equipment.</li>
     </ul>
 
     <div class="entry-header">
@@ -288,9 +347,9 @@
     </div>
     <p class="entry-company">SESI-SENAI – Taguatinga, DF, Brazil</p>
     <ul>
-      <li><strong>Science Fair participation:</strong> designed and presented interdisciplinary scientific projects, strengthening research methodology and critical thinking skills.</li>
-      <li><strong>Literary & Academic Showcases:</strong> academic presentations focused on written production, structured argumentation, and public communication.</li>
-      <li>Curriculum with emphasis on Biology, Chemistry, and Physics — building logical reasoning, data literacy, and a solid grounding in natural sciences.</li>
+      <li><strong>Science Fair:</strong> created the <strong>school garden</strong> at SESI as part of an interdisciplinary project whose irrigation system (AquaFloww) was developed by another class.</li>
+      <li><strong>SESI Literary Showcases:</strong> oral presentations and written production.</li>
+      <li>Curriculum with emphasis on Biology, Chemistry, and Physics — building logical reasoning and a solid grounding in natural sciences.</li>
     </ul>
   </section>
 
@@ -301,16 +360,15 @@
 
     <div class="entry-header">
       <h3>Administrative Assistant</h3>
-      <span class="entry-meta">2025</span>
+      <span class="entry-meta">Sep/2025 – Present · 20 hrs/week</span>
     </div>
     <p class="entry-company">Start Sports · Sports Program — SESI Taguatinga, DF, Brazil</p>
     <ul>
-      <li>Managed and organized contracts and official documents using <strong>Microsoft Word</strong> and <strong>Microsoft Excel</strong>, ensuring accuracy and compliance of administrative records.</li>
-      <li>Served as the primary point of contact for parents and guardians, delivering clear, professional, and empathetic communication.</li>
-      <li>Tracked and monitored payment schedules, maintaining financial consistency for program activities.</li>
-      <li>Coordinated administrative operations for sports activities, including scheduling, record-keeping, and logistical planning.</li>
-      <li>Provided organizational and logistical support during sporting competitions and events in <strong>Judo</strong>, <strong>Brazilian Jiu-Jitsu</strong>, and <strong>Gymnastics</strong>.</li>
-      <li>Assisted in the planning and execution of internal institutional events, contributing to smooth operational flow.</li>
+      <li>Serves approximately <strong>15–20 people per day</strong> (parents and guardians), resolving mainly <strong>payment</strong> questions and general inquiries about classes, tuition, and contracts; looks up records in the company system.</li>
+      <li>Builds and updates spreadsheets in <strong>Excel</strong> and <strong>Google Sheets</strong> tracking guardians with payments current vs. overdue, supporting billing organization and control — helping prevent delays and duplicate charges.</li>
+      <li>Creates <strong>forms</strong> to map parents’ interest in gymnastics materials, enrollment, and competition participation; extracts spreadsheets and analyzes results to decide whom to message.</li>
+      <li>Uses <strong>Google Drive</strong>, <strong>Google Docs</strong>, <strong>Canva</strong>, <strong>WhatsApp Business</strong>, and a scheduling system to support service and communication workflows.</li>
+      <li>Supports <strong>gymnastics</strong> and <strong>judo</strong> competitions (~5 large-scale events): score administration, souvenirs/medals, staffing schedules, materials, and transportation.</li>
     </ul>
   </section>
 
@@ -326,13 +384,52 @@
       </div>
       <p class="entry-company">Escola Brasiliense de Ginástica Rítmica (EBGR) — Brasília, DF, Brazil</p>
       <ul>
-        <li>Trained at <strong>elite competitive level</strong> for 5 years, representing the institution in regional and national tournaments across Brazil.</li>
-        <li>Training facilities: <strong>Catholic University of Brasília</strong> and <strong>SESI Taguatinga</strong>.</li>
-        <li>Training regimen: 4 hours per session, 3 days per week — developing exceptional time management, physical endurance, and performance under pressure.</li>
-        <li>Elite athletic career cultivated transferable professional competencies:
-          <strong>discipline</strong>, <strong>resilience</strong>, <strong>teamwork</strong>, <strong>emotional regulation</strong>, <strong>goal orientation</strong>, and <strong>long-term commitment</strong>.
-        </li>
+        <li>Competed in <strong>São Paulo</strong> and <strong>Brasília</strong>, with a standout result: <strong>1st place at Level 3</strong> in rhythmic gymnastics.</li>
+        <li>Among the more mature athletes on the team: traveled with younger girls and served as a <strong>role model and reference</strong> for posture and commitment.</li>
+        <li>Trained at elite competitive level for 5 years; facilities: <strong>Catholic University of Brasília</strong> and <strong>SESI Taguatinga</strong>.</li>
+        <li>Training regimen: 4 hours per session, 3 days per week — developing time management, discipline, and focus.</li>
+        <li>Supported training of younger athletes, strengthening communication, patience, and teamwork.</li>
       </ul>
+    </div>
+  </section>
+
+  <!-- ===== ADDITIONAL ACTIVITIES ===== -->
+  <section>
+    <h2>Additional Activities</h2>
+    <hr class="divider">
+    <ul>
+      <li>Volunteer organizing <strong>Catholic youth gatherings</strong>, <strong>Neocatechumenal Way</strong> activities, and <strong>pilgrimages</strong> — logistical and hospitality support within the community.</li>
+    </ul>
+  </section>
+
+  <!-- ===== CERTIFICATES ===== -->
+  <section>
+    <h2>Certificates &amp; Courses</h2>
+    <hr class="divider">
+
+    <div class="certificates-list">
+
+      <article class="certificate-card">
+        <h3>Biomedical Sciences Update Journey of the Federal District</h3>
+        <p class="certificate-meta"><strong>Issuer:</strong> Federal District Biomedical Association (ABDF) — ADUnB, Brasília/DF</p>
+        <p class="certificate-meta"><strong>Completed:</strong> Sep/2026 · 20 hrs</p>
+        <img src="../certs/jornada-abdf.jpg" alt="Certificate — Biomedical Sciences Update Journey of the Federal District — ABDF — Maryana Cardoso — Sep/2026 · 20 hrs">
+      </article>
+
+      <article class="certificate-card">
+        <h3>Extracorporeal Perfusion</h3>
+        <p class="certificate-meta"><strong>Issuer:</strong> Academic League of Imaging, Diagnosis and Therapy (LAIDT) — UCB</p>
+        <p class="certificate-meta"><strong>Completed:</strong> Jul/2026 · 10 hrs</p>
+        <img src="../certs/perfusao-laidt.jpg" alt="Certificate — Extracorporeal Perfusion — LAIDT/UCB — Maryana Cardoso — Jul/2026 · 10 hrs">
+      </article>
+
+      <article class="certificate-card">
+        <h3>1st LAIDT Imaging Mini-Course — Module I</h3>
+        <p class="certificate-meta"><strong>Issuer:</strong> Academic League of Imaging, Diagnosis and Therapy (LAIDT) — UCB</p>
+        <p class="certificate-meta"><strong>Completed:</strong> May/2026 · 2 hrs</p>
+        <img src="../certs/imaginologia-laidt.jpg" alt="Certificate — 1st LAIDT Imaging Mini-Course Module I — Maryana Cardoso — May/2026 · 2 hrs">
+      </article>
+
     </div>
   </section>
 
@@ -341,12 +438,16 @@
     <h2>Technical Skills</h2>
     <hr class="divider">
     <ul class="skills-grid">
-      <li>• Microsoft Word</li>
+      <li>• Google Sheets / Excel</li>
       <li>• Customer &amp; Client Relations</li>
-      <li>• Microsoft Excel</li>
+      <li>• Google Drive / Google Docs</li>
       <li>• Administrative Support</li>
+      <li>• Canva</li>
+      <li>• WhatsApp Business</li>
+      <li>• Scheduling systems</li>
       <li>• Document Management</li>
       <li>• Event Coordination</li>
+      <li>• Biosafety / laboratory practice</li>
     </ul>
   </section>
 
@@ -363,7 +464,7 @@
       <span class="tag">Accountability</span>
       <span class="tag">Time Management</span>
       <span class="tag">Proactivity</span>
-      <span class="tag">Resilience</span>
+      <span class="tag">Leading by Example</span>
       <span class="tag">Emotional Intelligence</span>
     </div>
   </section>
@@ -378,9 +479,9 @@
     </div>
     <div class="language-row">
       <span class="language-name">English</span>
-      <span class="language-level">Intermediate (conversation)</span>
+      <span class="language-level">Intermediate (everyday conversation)</span>
     </div>
-    <p class="language-note">6-month full-immersion English program in the United States, focused on conversational fluency and communication in international settings.</p>
+    <p class="language-note">Immersion in Washington, D.C. (USA); everyday conversational English. After returning, used English in coursework activities.</p>
   </section>
 
 </div>
