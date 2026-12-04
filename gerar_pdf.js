@@ -33,8 +33,10 @@ async function inlineImages(page, htmlDir) {
         const dataUri = `data:${mimeFor(imgPath)};base64,${buffer.toString('base64')}`;
         await page.evaluate(
             (oldSrc, newSrc) => {
-                document.querySelectorAll(`img[src="${oldSrc}"]`).forEach((img) => {
-                    img.setAttribute('src', newSrc);
+                document.querySelectorAll('img[src]').forEach((img) => {
+                    if (img.getAttribute('src') === oldSrc) {
+                        img.setAttribute('src', newSrc);
+                    }
                 });
             },
             src,
@@ -45,7 +47,7 @@ async function inlineImages(page, htmlDir) {
 
 function gerarAtsMd(baseDir) {
     const certPath = path.join(baseDir, 'certificados.json');
-    const outPath = path.join(baseDir, 'curriculo', 'curriculo-ats.md');
+    const outPath = path.join(baseDir, 'curriculo-ats.md');
     const certs = JSON.parse(fs.readFileSync(certPath, 'utf8'));
 
     const certLines = certs.map((c) => {
@@ -166,8 +168,8 @@ async function gerarPDF(htmlPath, pdfPath) {
 async function main() {
     const baseDir = __dirname;
 
-    const htmlBr = path.join(baseDir, 'curriculo', 'curriculobr.html');
-    const pdfBr = path.join(baseDir, 'curriculo', 'curriculobr.pdf');
+    const htmlBr = path.join(baseDir, 'curriculobr.html');
+    const pdfBr = path.join(baseDir, 'curriculobr.pdf');
 
     const htmlEn = path.join(baseDir, 'curriculoen', 'curriculoen.html');
     const pdfEn = path.join(baseDir, 'curriculoen', 'curriculoen.pdf');
@@ -186,7 +188,7 @@ async function main() {
         return;
     }
 
-    gerarAtsMd(baseDir);
+    console.log('  ATS mantido como arquivo-fonte atual (sem regeneração automática).');
 
     const sucessoBr = await gerarPDF(htmlBr, pdfBr);
     const sucessoEn = await gerarPDF(htmlEn, pdfEn);

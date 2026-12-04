@@ -65,6 +65,7 @@
     border-radius: 50%;
     margin-right: 20pt;
     flex-shrink: 0;
+    object-fit: cover;
   }
   .header-info {
     flex: 1;
@@ -93,6 +94,21 @@
     color: #1C64F2; 
     text-decoration: none; 
     margin-right: 15pt; 
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .profile-figure {
+    margin: 0 20pt 0 0;
+    flex-shrink: 0;
   }
 
   /* ======== SKILLS ======== */
@@ -140,11 +156,13 @@
     margin: 4pt 0;
   }
   .certificate-card .tags { margin: 4pt 0 6pt 0; }
+  .certificate-figure {
+    margin: 6pt 0 0 0;
+  }
   .certificate-card img {
     width: 100%;
     height: auto;
     border: 1pt solid #9CA3AF;
-    margin-top: 6pt;
   }
 
   /* ======== QUEBRAS DE PÁGINA ======== */
@@ -198,7 +216,10 @@
 <body>
 
 <header>
-  <img src="../imgs/perfil.jpeg" alt="Kawê Henrique Photo">
+  <figure class="profile-figure">
+    <img src="../imgs/perfil.jpeg" alt="Professional headshot of Kawe Henrique, a full-stack developer based in Brasilia">
+    <figcaption class="sr-only">Professional portrait of Kawe Henrique used as the visual identifier for this resume.</figcaption>
+  </figure>
   <div class="header-info">
     <h1>Kawê Henrique</h1>
     <p class="subtitle">Full-Stack Developer | Mobile (Flutter, React Native) | Laravel · React · MySQL</p>
@@ -214,8 +235,9 @@
 <section class="sobre">
   <h2>PROFESSIONAL SUMMARY</h2>
   <div class="section-divider"></div>
-  <p><strong>Objective:</strong> Full-stack web development with emphasis on Laravel and React, combining direct user communication with software engineering best practices.</p>
-  <p>Software Engineering undergraduate at Universidade Católica de Brasília (UCB), with a technical degree in Systems Development from SENAI-DF. Currently interning at DF Informática, where I develop and maintain web systems, handle direct client support, and gather requirements. Experienced in technical presentations to diverse audiences — including events such as Mundo SENAI, which drew interest from the agribusiness sector. Collaborative, empathetic, and committed to continuous learning.</p>
+  <p>I am Kawê Henrique, a full-stack developer in training with hands-on experience in web systems, integrations, automation, and app publishing. I study Software Engineering at UCB, completed the SENAI Systems Development technical program, and currently work in production environments with real client software, technical support, and continuous product improvement.</p>
+  <p>My core stack includes Laravel, React, TypeScript, MySQL, and Flutter, always connecting business needs with practical software delivery. I work well across requirements gathering, production troubleshooting, user communication, and turning operational demands into usable digital solutions.</p>
+  <p>I am building my career around full-stack development, web products, and system integrations, combining technical execution, operational awareness, and clear communication.</p>
 </section>
 
 <section>
@@ -224,19 +246,19 @@
   
   <ul>
     <li>Programming Logic</li>
-    <li>Databases: MySQL</li>
-    <li>Back-end: Python, PHP, Laravel</li>
-    <li>Front-end: HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, shadcn/ui</li>
-    <li>Mobile: Flutter, React Native</li>
-    <li>App publishing: Google Play Console, Apple App Store Connect</li>
-    <li>REST API development and integration; payment gateways (Mercado Pago, Cielo, Asaas)</li>
-    <li>Excel/PDF export (ExcelJS, jsPDF, DomPDF)</li>
-    <li>UI animations: Framer Motion</li>
-    <li>Version Control: Git and GitHub</li>
-    <li>Low-code / prototyping: Lovable</li>
-    <li>UI/UX fundamentals applied to web interfaces (usability, visual hierarchy, and responsiveness)</li>
+    <li>Databases: MySQL, relational modeling, SQL queries, and data-oriented business rules</li>
+    <li>Back-end: Python, PHP, Laravel, REST APIs, authentication, and system integrations</li>
+    <li>Front-end: HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, shadcn/ui, and interface motion</li>
+    <li>Architecture and product: multitenancy, role-based panels, user requirements gathering, and iterative system evolution</li>
+    <li>Mobile: Flutter, React Native, and Expo</li>
+    <li>App publishing: Google Play Console, Apple App Store Connect, and Apple Developer support</li>
+    <li>REST API development and integrations; payment gateways (Mercado Pago, Cielo, Asaas), WhatsApp, and operational flows</li>
+    <li>Excel/PDF export pipelines (ExcelJS, jsPDF, DomPDF) and document generation</li>
+    <li>Workflow automation and operational tooling (TikTok, WhatsApp, EA FC, and desktop utilities)</li>
+    <li>Version Control: Git and GitHub | Low-code / prototyping: Lovable | Figma | Excel</li>
+    <li>UI/UX fundamentals applied to web interfaces (usability, hierarchy, accessibility, and responsiveness)</li>
     <li>Requirements gathering with users (interviews and needs validation)</li>
-    <li>Excel (spreadsheets, queries, and data management)</li>
+    <li>Excel (spreadsheets, queries, operational organization, and data control)</li>
   </ul>
 </section>
 
@@ -253,31 +275,35 @@
   
   <h3>Technical Degree in Systems Development — SENAI Taguatinga</h3>
   <p style="font-size: 9pt; color: #6B7280; margin: 4pt 0;">2024 – 2025 | Taguatinga, DF, Brazil (concurrent with high school)</p>
+  <p style="font-size: 9pt; color: #6B7280; margin: 2pt 0 0 0;">Program completed; diploma reportedly issued and pending email delivery.</p>
   
   <h3>High School — SESI-SENAI DF</h3>
   <p style="font-size: 9pt; color: #6B7280; margin: 4pt 0;">2024 – 2025 | Taguatinga, DF, Brazil</p>
+  <p style="font-size: 9pt; color: #6B7280; margin: 2pt 0 0 0;">Completed on December 10, 2025; certificate issued by Centro de Ensino do SESI de Taguatinga on April 18, 2026.</p>
 </section>
 
 <section>
   <h2>EXPERIENCE</h2>
   <div class="section-divider"></div>
   
-  <h3>Software Development Intern (junior-level scope) — DF Informática</h3>
+  <h3>Software Development Intern — DF Solutions Software (formerly DF Informática)</h3>
   <p style="font-size: 9pt; color: #6B7280; margin: 4pt 0 8pt 0;">2025 – Present | Brasília, DF, Brazil</p>
   <ul>
     <li>Developed web systems using PHP, Laravel, HTML, CSS, JavaScript, TypeScript, and React</li>
     <li>Maintained systems and fixed critical bugs in business rules, monetary values, and back-end logic</li>
     <li>Performed MySQL database queries and data manipulation</li>
-    <li>Contributed to company client projects: API integrations, payment gateways, Excel/PDF exports, and app publishing on Google Play and Apple App Store</li>
+    <li>Contributed to client projects from DF Solutions Software: API integrations, payment gateways, Excel/PDF exports, and app publishing on Google Play and Apple App Store</li>
     <li>Applied UI/UX principles and visual fidelity to client-requested layouts</li>
     <li>Provided direct client support for requirements gathering, active listening, and issue resolution</li>
     <li>Held screen-share client meetings to gather bugs and feature requests, then implemented the changes</li>
     <li>Participated in planning meetings and project follow-ups</li>
+    <li>Provided operational support for video verification and issuance of eCPF A1/A3 and eCNPJ A1/A3 digital certificates inside DF Solutions workflows, through a front contracted via AR Otto Certificadora</li>
+    <li>Handled Apple Developer support cases, including phone calls with Apple, to unblock app/account publication issues</li>
     <li>Applied version control with Git and programming best practices</li>
   </ul>
 
-  <p style="font-size: 10pt; font-weight: 600; margin: 12pt 0 4pt 0;"><strong>Professional deliverables — client projects (DF Informática)</strong></p>
-  <p style="font-size: 9pt; color: #6B7280; margin: 0 0 8pt 0;">Development, integrations, and maintenance on systems delivered by the company to its clients. Company/client projects — not personal authorship.</p>
+  <p style="font-size: 10pt; font-weight: 600; margin: 12pt 0 4pt 0;"><strong>Professional deliverables — client projects (DF Solutions Software, formerly DF Informática)</strong></p>
+  <p style="font-size: 9pt; color: #6B7280; margin: 0 0 8pt 0;">Development, integrations, and maintenance on systems handled by the company's software arm. Company/client projects — not personal authorship.</p>
 
   <h3 style="font-size: 11pt; margin-top: 10pt;">INO9 Sports — Sports management system (client)</h3>
   <p style="font-size: 9pt; color: #6B7280; margin: 4pt 0 6pt 0;"><a href="https://sistema.ino9sports.com" target="_blank" rel="noopener">sistema.ino9sports.com</a></p>
@@ -370,7 +396,7 @@
 <section id="certifications">
   <h2>CERTIFICATIONS</h2>
   <div class="section-divider"></div>
-  <p class="certificate-meta" style="margin-bottom: 8pt;">8 completed certifications — verifiable metadata for ATS screening and credential ID validation (Cisco Networking Academy).</p>
+  <p class="certificate-meta" style="margin-bottom: 8pt;">10 completed credentials — including attached completion documents and verifiable metadata.</p>
 
   <div class="certificates-list">
 
@@ -379,7 +405,10 @@
       <p class="certificate-meta"><strong>Issuer:</strong> <span itemprop="recognizedBy">Cisco Networking Academy / Python Institute (OpenEDG)</span></p>
       <p class="certificate-meta"><strong>Completed:</strong> <time itemprop="dateCreated" datetime="2024-11-14">November 14, 2024</time></p>
       <div class="tags"><span>Python 3</span><span>Algorithms</span><span>PCEP</span></div>
-      <img src="../imgs/certificado.jpeg" alt="Python Essentials 1 Certificate — Cisco Networking Academy / Python Institute — Kawê Henrique — November 14, 2024" itemprop="image">
+      <figure class="certificate-figure">
+        <img src="../imgs/certificado.jpeg" alt="Image of the Python Essentials 1 certificate issued by Cisco Networking Academy and Python Institute to Kawe Henrique on November 14, 2024" itemprop="image">
+        <figcaption class="sr-only">Visual certificate for Python Essentials 1 with holder name, issuer, and completion date.</figcaption>
+      </figure>
     </article>
 
     <article class="certificate-card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
@@ -387,7 +416,10 @@
       <p class="certificate-meta"><strong>Issuer:</strong> <span itemprop="recognizedBy">SENAI-DF</span></p>
       <p class="certificate-meta"><strong>Completed:</strong> <time itemprop="dateCreated" datetime="2024-10-24">October 24, 2024</time> · 8h</p>
       <div class="tags"><span>Networking</span><span>Career</span><span>Professional communication</span></div>
-      <img src="../imgs/certificado1.jpeg" alt="Advanced Professional Networking Strategies Certificate — SENAI-DF — Kawê Henrique — October 24, 2024" itemprop="image">
+      <figure class="certificate-figure">
+        <img src="../imgs/certificado1.jpeg" alt="Image of the Advanced Professional Networking Strategies certificate issued by SENAI-DF to Kawe Henrique on October 24, 2024" itemprop="image">
+        <figcaption class="sr-only">Visual certificate for Advanced Professional Networking Strategies.</figcaption>
+      </figure>
     </article>
 
     <article class="certificate-card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
@@ -395,7 +427,10 @@
       <p class="certificate-meta"><strong>Issuer:</strong> <span itemprop="recognizedBy">Intelbras ITEC</span></p>
       <p class="certificate-meta"><strong>Completed:</strong> <time itemprop="dateCreated" datetime="2024-05-14">May 14, 2024</time> · 5h</p>
       <div class="tags"><span>Intelbras</span><span>Condominium communication</span><span>Telephony</span></div>
-      <img src="../imgs/certificado2.jpeg" alt="Technical: Condominium Communication Center Certificate — Intelbras ITEC — Kawê Henrique — May 14, 2024" itemprop="image">
+      <figure class="certificate-figure">
+        <img src="../imgs/certificado2.jpeg" alt="Image of the Technical: Condominium Communication Center certificate issued by Intelbras ITEC to Kawe Henrique on May 14, 2024" itemprop="image">
+        <figcaption class="sr-only">Visual certificate for the condominium communication center technical course.</figcaption>
+      </figure>
     </article>
 
     <article class="certificate-card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
@@ -403,7 +438,10 @@
       <p class="certificate-meta"><strong>Issuer:</strong> <span itemprop="recognizedBy">Cisco Networking Academy</span></p>
       <p class="certificate-meta"><strong>Completed:</strong> <time itemprop="dateCreated" datetime="2024-05-28">May 28, 2024</time></p>
       <div class="tags"><span>Cybersecurity</span><span>Threats</span><span>Online safety</span></div>
-      <img src="../imgs/certificado3.jpeg" alt="Introduction to Cybersecurity Certificate — Cisco Networking Academy — Kawê Henrique — May 28, 2024" itemprop="image">
+      <figure class="certificate-figure">
+        <img src="../imgs/certificado3.jpeg" alt="Image of the Introduction to Cybersecurity certificate issued by Cisco Networking Academy to Kawe Henrique on May 28, 2024" itemprop="image">
+        <figcaption class="sr-only">Visual certificate for Introduction to Cybersecurity.</figcaption>
+      </figure>
     </article>
 
     <article class="certificate-card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
@@ -411,7 +449,10 @@
       <p class="certificate-meta"><strong>Issuer:</strong> <span itemprop="recognizedBy">Cisco Networking Academy / Python Institute / Senai-DF Taguatinga</span></p>
       <p class="certificate-meta"><strong>Completed:</strong> <time itemprop="dateCreated" datetime="2025-08-27">August 27, 2025</time></p>
       <div class="tags"><span>Python</span><span>OOP</span><span>Intermediate</span></div>
-      <img src="../imgs/certificado4.png" alt="Python Essentials 2 Certificate — Cisco / Python Institute / Senai-DF — Kawê Henrique — August 27, 2025" itemprop="image">
+      <figure class="certificate-figure">
+        <img src="../imgs/certificado4.png" alt="Image of the Python Essentials 2 certificate issued by Cisco Networking Academy, Python Institute, and Senai-DF to Kawe Henrique on August 27, 2025" itemprop="image">
+        <figcaption class="sr-only">Visual certificate for Python Essentials 2.</figcaption>
+      </figure>
     </article>
 
     <article class="certificate-card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
@@ -419,7 +460,10 @@
       <p class="certificate-meta"><strong>Issuer:</strong> <span itemprop="recognizedBy">Cisco Networking Academy / Senai-DF Taguatinga</span></p>
       <p class="certificate-meta"><strong>Completed:</strong> <time itemprop="dateCreated" datetime="2025-11-04">November 4, 2025</time></p>
       <div class="tags"><span>Data analysis</span><span>Data</span><span>Cisco</span></div>
-      <img src="../imgs/certificado_bancodedados.jpg" alt="Fundamentals of Data Analysis Certificate — Cisco / Senai-DF — Kawê Henrique — November 4, 2025" itemprop="image">
+      <figure class="certificate-figure">
+        <img src="../imgs/certificado_bancodedados.jpg" alt="Image of the Fundamentals of Data Analysis certificate issued by Cisco Networking Academy and Senai-DF to Kawe Henrique on November 4, 2025" itemprop="image">
+        <figcaption class="sr-only">Visual certificate for Fundamentals of Data Analysis.</figcaption>
+      </figure>
     </article>
 
     <article class="certificate-card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
@@ -428,7 +472,10 @@
       <p class="certificate-meta"><strong>Completed:</strong> <time itemprop="dateCreated" datetime="2026-05-19">May 19, 2026</time></p>
       <p class="certificate-id"><strong>Credential ID:</strong> <span itemprop="identifier">e3691833-fe40-420e-9cd1-cdc9ced339fa</span></p>
       <div class="tags"><span>CSS</span><span>Web layout</span><span>Responsive design</span></div>
-      <img src="../imgs/css.png" alt="CSS Essentials Certificate — Cisco Networking Academy — Kawê Henrique — May 19, 2026" itemprop="image">
+      <figure class="certificate-figure">
+        <img src="../imgs/css.png" alt="Image of the CSS Essentials certificate issued by Cisco Networking Academy to Kawe Henrique on May 19, 2026" itemprop="image">
+        <figcaption class="sr-only">Visual certificate for CSS Essentials.</figcaption>
+      </figure>
     </article>
 
     <article class="certificate-card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
@@ -437,7 +484,33 @@
       <p class="certificate-meta"><strong>Completed:</strong> <time itemprop="dateCreated" datetime="2026-05-07">May 7, 2026</time></p>
       <p class="certificate-id"><strong>Credential ID:</strong> <span itemprop="identifier">4846c9e0-6835-43c6-9dc1-30ad81cb66d9</span></p>
       <div class="tags"><span>Information security</span><span>Cybersecurity</span><span>Cisco</span></div>
-      <img src="../imgs/ameacas_ciberneticas.png" alt="Cyber Threat Management Certificate — Cisco Networking Academy — Kawê Henrique — May 7, 2026" itemprop="image">
+      <figure class="certificate-figure">
+        <img src="../imgs/ameacas_ciberneticas.png" alt="Image of the Cyber Threat Management certificate issued by Cisco Networking Academy to Kawe Henrique on May 7, 2026" itemprop="image">
+        <figcaption class="sr-only">Visual certificate for Cyber Threat Management.</figcaption>
+      </figure>
+    </article>
+
+    <article class="certificate-card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+      <h3 itemprop="name">High School Completion Certificate</h3>
+      <p class="certificate-meta"><strong>Issuer:</strong> <span itemprop="recognizedBy">Centro de Ensino do SESI de Taguatinga / SESI — Servico Social da Industria</span></p>
+      <p class="certificate-meta"><strong>Completed:</strong> <time itemprop="dateCreated" datetime="2025-12-10">December 10, 2025</time></p>
+      <p class="certificate-meta"><strong>Certificate issued:</strong> April 18, 2026</p>
+      <div class="tags"><span>High school</span><span>SESI</span><span>Core education</span></div>
+      <figure class="certificate-figure">
+        <img src="../imgs/certificado_ensino_medio.png" alt="Image of the high school completion certificate issued by Centro de Ensino do SESI de Taguatinga to Kawe Henrique" itemprop="image">
+        <figcaption class="sr-only">Visual proof of high school completion from SESI, included as supporting education evidence.</figcaption>
+      </figure>
+    </article>
+
+    <article class="certificate-card" itemscope itemtype="https://schema.org/EducationalOccupationalCredential">
+      <h3 itemprop="name">Registration Agent Training</h3>
+      <p class="certificate-meta"><strong>Issuer:</strong> <span itemprop="recognizedBy">AC SyngularID / Universidade Certifica</span></p>
+      <p class="certificate-meta"><strong>Completed:</strong> <time itemprop="dateCreated" datetime="2026-11-16">November 16, 2026</time> · 20h</p>
+      <div class="tags"><span>Registration agent</span><span>Digital certificates</span><span>Video verification</span></div>
+      <figure class="certificate-figure">
+        <img src="../imgs/certificado_agente_registro.png" alt="Image of the registration agent training certificate issued by AC SyngularID and Universidade Certifica to Kawe Henrique" itemprop="image">
+        <figcaption class="sr-only">Visual proof of registration agent training, included as supporting evidence for digital certificate operations.</figcaption>
+      </figure>
     </article>
 
   </div>
@@ -480,6 +553,31 @@
   <ul>
     <li>Portuguese — Native</li>
     <li>English — Elementary / A2 (technical reading and developing professional communication)</li>
+  </ul>
+</section>
+
+<section>
+  <h2>RELEVANT DETAILS</h2>
+  <div class="section-divider"></div>
+
+  <h3>Automation and personal labs</h3>
+  <ul>
+    <li>TikTok collection workflow automation using a real browser, CDP, and anti-bot handling strategies</li>
+    <li>Desktop tool for authorized monitoring of the EA FC Ultimate Team Web App</li>
+    <li>WhatsApp sticker studio with preserved audio through a custom WebP + Opus delivery flow</li>
+  </ul>
+
+  <h3>Academic work and education context</h3>
+  <ul>
+    <li>Repository-tracked work in databases, logic/algorithms, process flows, and ethics-related software engineering discussions</li>
+    <li>Academic project for table reservation and management with briefing, personas, client interviews, and Figma modeling</li>
+    <li>AquaFloww showcased at Mundo SENAI, the SENAI IT event, and the SESI Science Fair</li>
+  </ul>
+
+  <h3>Current complementary scope</h3>
+  <ul>
+    <li>Video verification support and issuance routines for eCPF A1/A3 and eCNPJ A1/A3 digital certificates</li>
+    <li>Apple Developer support coordination to unblock app publication and maintenance issues</li>
   </ul>
 </section>
 
